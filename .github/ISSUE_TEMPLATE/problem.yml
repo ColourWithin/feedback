@@ -1,0 +1,99 @@
+name: Report a problem
+description: Something in the app isn't working the way you expected.
+title: "Problem: <one-line summary>"
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry the app isn't behaving. The more detail you can give, the faster we can find the cause.
+
+        **Please don't include personal information** (your full name, address, or anything you wouldn't want public). The form below only asks for context that doesn't require sensitive data.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what the app did, in your own words.
+      placeholder: "I was colouring a page and the whole screen flashed black, then came back. The strokes I'd just made were gone."
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-expected
+    attributes:
+      label: What did you expect?
+      description: Describe what you thought would happen instead.
+      placeholder: "The strokes should stay on the page. The screen shouldn't flash."
+    validations:
+      required: true
+
+  - type: textarea
+    id: how-to-reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: A short list of steps. The more specific, the better.
+      placeholder: |
+        1. Open the app.
+        2. Tap any page on the home screen.
+        3. Drag the pencil across the page.
+        4. The screen flashes after about 5 seconds.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: How often does this happen?
+      options:
+        - Every time
+        - Most of the time
+        - Sometimes
+        - Once (haven't been able to make it happen again)
+    validations:
+      required: true
+
+  - type: input
+    id: ipad-model
+    attributes:
+      label: Which iPad?
+      description: e.g. "iPad Air (11-inch, M2)" or "iPad Pro 12.9-inch, 2022". You can find this in iPad Settings → General → About → Model Name.
+      placeholder: "iPad Air (11-inch, M2)"
+    validations:
+      required: true
+
+  - type: input
+    id: ipados-version
+    attributes:
+      label: iPadOS version
+      description: iPad Settings → General → About → iPadOS Version.
+      placeholder: "iPadOS 18.4"
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Colour Within version
+      description: Open the app, tap Settings (the gear icon), scroll to the bottom — the version is shown there. e.g. "2.1.0 (build 142)".
+      placeholder: "2.1.0 (build 142)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video (optional)
+      description: Drag-and-drop attachments work in this field. A short screen recording is often the fastest way to show what's happening.
+
+  - type: checkboxes
+    id: pre-submission
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed any personal information from the fields above (full name, address, account details, etc.).
+          required: true
+        - label: I searched existing issues to make sure I'm not filing a duplicate.
+          required: true
+        - label: I'm not reporting a security vulnerability — I understand those go through GitHub's private vulnerability reporting instead.
+          required: true

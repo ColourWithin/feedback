@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: My subscription or billing
+    url: https://support.apple.com/billing
+    about: Subscriptions are managed by Apple through the App Store. We can't refund or change them on this side.
+
+  - name: Open-ended question or idea
+    url: https://github.com/ColourWithin/feedback/discussions
+    about: For chats, questions, and ideas that aren't yet a concrete bug or feature request.
+
+  - name: I think I found a security issue
+    url: https://github.com/ColourWithin/feedback/security/advisories/new
+    about: Please don't file security reports as public issues. Use GitHub's private vulnerability reporting instead.
+
+  - name: Privacy or data-deletion request
+    url: mailto:team@colourwithin.app
+    about: Anything that involves your personal data or account state. Email us directly so we can handle it privately.

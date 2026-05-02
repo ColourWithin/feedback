@@ -1,0 +1,57 @@
+name: Suggest something
+description: Suggest a feature, change, or improvement.
+title: "Suggestion: <one-line summary>"
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. We read every suggestion, even if we don't reply to all of them, and they shape what we work on next.
+
+        **A few things to know:**
+        - We're a small team. Not every suggestion can become a feature, but every one is read and considered.
+        - We deliberately keep the app focused. We sometimes turn down good suggestions because they don't fit the meditative, low-distraction posture of the app.
+        - We won't add notifications, streaks, daily challenges, or social features.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like the app to do?
+      description: Describe the feature or change in your own words.
+      placeholder: "When I finish a page, I'd like to compare it side-by-side with the original."
+    validations:
+      required: true
+
+  - type: textarea
+    id: when
+    attributes:
+      label: When would you use this?
+      description: Help us understand the moment this fits into. The more concrete, the better.
+      placeholder: "After I finish a page, I sometimes want to see how my colour choices compare to the cover art. Right now I have to switch out of the app to look the page up again."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you handle this today?
+      description: What do you do without this feature? Sometimes the workaround is good enough; sometimes it tells us how big the gap is.
+      placeholder: "I screenshot the original page on the home screen, then look at it in Photos while colouring."
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Sketches or examples (optional)
+      description: If you have a quick mock-up, screenshot, or example from another app that does something similar, attach it here. Drag-and-drop works in this field.
+
+  - type: checkboxes
+    id: pre-submission
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions to make sure I'm not filing a duplicate.
+          required: true
+        - label: This isn't a bug report — if the app is broken, I'll use the "Report a problem" template instead.
+          required: true
+        - label: I understand "no" is a valid reply, especially for features that would change the calm, focused nature of the app.
+          required: true
